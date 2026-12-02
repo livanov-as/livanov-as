@@ -16,24 +16,23 @@ Currently, I am focused on building my full-stack project, **al-devstack**. I re
 
 ---
 
-### 🛠️ Tech I Use
+### 🛠 Tech I Use
 
-* **Frontend Domain:** JavaScript (ES6+), React 19 (Vite), Tailwind CSS v4.
-* **Backend & DB Layer:** Node.js, Express 5, Python, MongoDB Atlas.
-* **DevOps & Deployment:** Docker, GitHub Actions CI/CD, Nginx, Vercel, Railway.
+- **Frontend Domain:** TypeScript, React 19 (Vite 8), Tailwind CSS v4, TanStack Query, PWA.
+- **Backend & DB Layer:** Node.js, NestJS 10, Socket.io, Python 3.11 (Playwright), MongoDB Atlas.
+- **AI & DevOps:** Dual-Mode AI Gateway (Ollama / OpenRouter), Docker, GitHub Actions CI/CD, Nginx, Vercel, Railway.
 
 ---
 
-### 📊 About My Project: [al-devstack](https://github.com/livanov-as/al-devstack)
+### 📊 About My Project: al-devstack
 
-**A real-time GIS dashboard to monitor freeCodeCamp learning progress.**
-*I built this system to scrape timeline data every week and visualize it on an interactive world map.*
+**A production-grade Full-Stack GIS telemetry dashboard, self-healing scraper, and bilingual AI Technical Interviewer for freeCodeCamp v9.** 🌐 [Live Production & Demo Sandbox](https://al-devstack.vercel.app) · 💻 [Source Code & Docs](https://github.com/livanov-as/al-devstack)
 
-#### ⚡ What I've done here so far:
+#### ⚡ Key Engineering Highlights:
 
-* **Docker Optimization:** Switched to lightweight multi-stage Alpine builds. Reduced the parser image size from 2.9 GB to 1.52 GB and shrunk the frontend to 48.8 MB.
-* **Automation:** Set up an asynchronous Python + Playwright scraper running via GitHub Actions with automated backend cache invalidation.
-* **Deployment:** Got the entire setup running in the cloud using free tiers with a $0 budget.
+- **Multi-Tenant Security & FinOps ($0/mo):** Built 3-tier RBAC (`ADMIN`, `USER`, `DEMO_USER`) with HttpOnly JWT cookies, atomic MongoDB FIFO 10-slot rotation, and a zero-cost in-memory RAM sandbox for instant recruiter testing.
+- **Sandboxed AI Agents:** Engineered a dual-mode AI Gateway (`Local Ollama` + `OpenRouter Free`) serialized via `p-queue` powering an adaptive bilingual (`EN`/`RU`) AI Tech Interviewer, background task enricher, and LLM-driven self-healing CSS selector pipeline.
+- **Real-Time & Container Optimization:** Added user-isolated Socket.io rooms, 21 automated CI tests (`Vitest` & `pytest`), and multi-stage Alpine builds reducing the parser image from 2.9 GB to **1.54 GB** and frontend to **49 MB** (`99–100/100` Desktop Lighthouse).
 
 ---
 
