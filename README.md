@@ -19,7 +19,7 @@ Currently, I am focused on building my full-stack project, **al-devstack**. I re
 ### 🛠 Tech I Use
 
 - **Frontend Domain:** TypeScript, React 19 (Vite 8), Tailwind CSS v4, TanStack Query, PWA.
-- **Backend & DB Layer:** Node.js, NestJS 10, Socket.io, Python 3.11 (Playwright), MongoDB Atlas.
+- **Backend & DB Layer:** Node.js, NestJS 10, Socket.io, Python 3.11 (Playwright), MongoDB Atlas, Redis (ioredis).
 - **AI & DevOps:** Dual-Mode AI Gateway (Ollama / OpenRouter), Docker, GitHub Actions CI/CD, Nginx, Vercel, Railway.
 
 ---
@@ -32,7 +32,7 @@ Currently, I am focused on building my full-stack project, **al-devstack**. I re
 
 - **Multi-Tenant Security & FinOps ($0/mo):** Built 3-tier RBAC (`ADMIN`, `USER`, `DEMO_USER`) with HttpOnly JWT cookies, atomic MongoDB FIFO 10-slot rotation, and a zero-cost in-memory RAM sandbox for instant recruiter testing.
 - **Sandboxed AI Agents:** Engineered a dual-mode AI Gateway (`Local Ollama` + `OpenRouter Free`) serialized via `p-queue` powering an adaptive bilingual (`EN`/`RU`) AI Tech Interviewer, background task enricher, and LLM-driven self-healing CSS selector pipeline.
-- **Real-Time & Container Optimization:** Added user-isolated Socket.io rooms, 21 automated CI tests (`Vitest` & `pytest`), and multi-stage Alpine builds reducing the parser image from 2.9 GB to **1.54 GB** and frontend to **49 MB** (`99–100/100` Desktop Lighthouse).
+- **Real-Time & Container Optimization:** Added user-isolated Socket.io rooms, 26 automated CI tests (`Vitest` & `pytest`), and multi-stage Alpine builds reducing the parser image from 2.9 GB to **1.54 GB** and frontend to **49 MB** (`99–100/100` Desktop Lighthouse).
 
 ---
 
